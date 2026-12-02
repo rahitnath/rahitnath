@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @rahitnath
+- 👋 Hi, I’m @Rahit
 - 👀 Full Stack Development and Machine Learning as well
 - 🌱 currently learning ExtJs
 - 💞️ looking to collaborate on ...
